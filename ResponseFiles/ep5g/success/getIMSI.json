@@ -1,0 +1,28 @@
+{
+  "apn": "Melbourne-APN",
+  "apns": [
+    {
+      "ipAddress": "172.16.1.80",
+      "isDefault": false,
+      "isOnline": false,
+      "name": "Melbourne-APN",
+      "rbmsCidrs": [
+        "192.71.20.60/24",
+        "192.176.1.0/28"
+      ]
+    }
+  ],
+  "iccid": "893110400000000243",
+  "imei": "350884580286873",
+  "imeiSv": "8634200478928215",
+  "imsi": "310014123456790",
+  "ipAddress": "172.16.1.80",
+  "isBlocked": false,
+  "isBulkProvisioned": false,
+  "isGateway": true,
+  "isLockedToDevice": false,
+  "isOnline": true,
+  "isWatchdog": false,
+  "name": "CZ_Corner_01ō",
+  "status": "Online"
+}

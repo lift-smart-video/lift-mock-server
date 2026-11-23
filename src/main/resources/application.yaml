@@ -1,0 +1,17 @@
+server:
+  port: 6002
+
+ep5g:
+  response_path: C:\Softwares\workspace\lift\mock-server\ResponseFiles\
+  host: 127.0.0.1
+  port: 7080
+  list_imsi_endpoint: /v2/organization/{OrganizationName}/site/{SiteName}/nc/imsi
+  get_imsi_endpoint: /v2/organization/{OrganizationName}/site/{SiteName}/nc/imsi/{imsi}
+
+cces:
+  response_path: C:\Softwares\workspace\lift\mock-server\ResponseFiles\
+  host: 127.0.0.1
+  port: 7081
+  fetch_ue_identifier: /eees-ueidentifier/v1/ue-identifier/fetch
+
+ep5g_certificate_path: C:\Softwares\workspace\dst-cis-cn\mock-server\certificate\keystore\mock-server.keystore

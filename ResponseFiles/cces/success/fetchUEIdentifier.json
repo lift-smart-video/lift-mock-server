@@ -1,0 +1,10 @@
+{
+  "gpsi": "msisdn-8613412340001",
+  "permUeId": "imsi-330130123456789",
+  "apn": "apn.example",
+  "allocatedIpv4Address": "198.51.100.1",
+  "allocatedIpv6Address": "2001:db8:85a3::8a2e:270:7334",
+  "ratType": "EUTRAN",
+  "servingNetworkId": "330130",
+  "clli": "ABDLFLXA"
+}

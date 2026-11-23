@@ -1,0 +1,1117 @@
+// SPDX-FileCopyrightText: 2026 Ericsson AB
+//
+// SPDX-License-Identifier: MIT
+
+package org.none.lift.mock.util;
+
+import org.apache.commons.lang3.StringUtils;
+import org.apache.commons.text.WordUtils;
+
+
+import java.io.BufferedReader;
+import java.io.FileReader;
+import java.time.LocalDateTime;
+import java.time.format.DateTimeFormatter;
+import java.util.*;
+import java.util.stream.Collectors;
+
+public class Test {
+
+    public static void main(String[] args) {
+
+        DateTimeFormatter df = DateTimeFormatter.ofPattern("yyyy-MM-dd");
+        System.out.println("Parsing date="+LocalDateTime.parse("26:09:2022 16:18:35:338", df));
+
+        String searchString = "<name>responseCode</name><value><i4>";
+
+        String a = "5003,5003";
+            Arrays.asList(a.split(","));
+        System.out.println( Arrays.asList(a.split(",")));
+        Map<String, Integer> map = new HashMap<>();
+        map.put("A", 1);
+        map.put("B", 2);
+        map.put("C", 3);
+        map.put("D", 3);
+        //final String s = map.entrySet().stream().sequential().map((entry) -> entry.getKey()).collect(Collectors.joining());
+        //Arrays.stream(s.split(",")).sequential().collect(Collectors.joining());
+
+        //final List<String> red = map.entrySet().stream().map((entry -> entry.getKey())).collect(Collectors.toList());
+
+        //System.out.println("reduce="+red.stream().sequential().collect(Collectors.joining()).toString());
+
+        //red.split()
+        //System.out.println("finalvalue="+ map.entrySet().stream().map((entry) -> entry.getKey()).sequential().collect(Collectors.joining()));
+        StringBuffer  aa = new StringBuffer("<methodResponse><params><param><value><struct><member><name>accountFlagsAfter</name><value><struct><member><name>activationStatusFlag</name><value><boolean>1</boolean></value></member><member><name>negativeBarringStatusFlag</name><value><boolean>0</boolean></value></member><member><name>serviceFeePeriodExpiryFlag</name><value><boolean>0</boolean></value></member><member><name>serviceFeePeriodWarningActiveFlag</name><value><boolean>0</boolean></value></member><member><name>supervisionPeriodExpiryFlag</name><value><boolean>0</boolean></value></member><member><name>supervisionPeriodWarningActiveFlag</name><value><boolean>0</boolean></value></member></struct></value></member><member><name>accountFlagsBefore</name><value><struct><member><name>activationStatusFlag</name><value><boolean>1</boolean></value></member><member><name>negativeBarringStatusFlag</name><value><boolean>0</boolean></value></member><member><name>serviceFeePeriodExpiryFlag</name><value><boolean>0</boolean></value></member><member><name>serviceFeePeriodWarningActiveFlag</name><value><boolean>0</boolean></value></member><member><name>supervisionPeriodExpiryFlag</name><value><boolean>0</boolean></value></member><member><name>supervisionPeriodWarningActiveFlag</name><value><boolean>0</boolean></value></member></struct></value></member><member><name>accountValue1</name><value><string>5398000</string></value></member><member><name>availableServerCapabilities</name><value><array><data><value><i4>671429120</i4></value></data></array></value></member><member><name>creditClearanceDate</name><value><dateTime.iso8601>20291207T12:00:00+0000</dateTime.iso8601></value></member><member><name>currency1</name><value><string>INR</string></value></member><member><name>dedicatedAccountInformation</name><value><array><data><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>2200</string></value></member><member><name>dedicatedAccountID</name><value><i4>2</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>2200</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>99991231T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>00000101T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>0</string></value></member><member><name>dedicatedAccountID</name><value><i4>4</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>110</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>99991231T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>00000101T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>0</string></value></member><member><name>dedicatedAccountID</name><value><i4>5</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>0</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>99991231T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>00000101T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>0</string></value></member><member><name>dedicatedAccountID</name><value><i4>7</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>0</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>99991231T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>00000101T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>0</string></value></member><member><name>dedicatedAccountID</name><value><i4>8</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>0</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>99991231T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>00000101T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>0</string></value></member><member><name>dedicatedAccountID</name><value><i4>9</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>0</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>99991231T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>00000101T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>0</string></value></member><member><name>dedicatedAccountID</name><value><i4>11</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>0</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>20151204T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>00000101T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>0</string></value></member><member><name>dedicatedAccountID</name><value><i4>22</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>0</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>99991231T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>00000101T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>0</string></value></member><member><name>dedicatedAccountID</name><value><i4>23</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>0</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>99991231T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>00000101T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>0</string></value></member><member><name>dedicatedAccountID</name><value><i4>24</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>0</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>99991231T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>00000101T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>0</string></value></member><member><name>dedicatedAccountID</name><value><i4>31</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>0</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>99991231T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>00000101T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>0</string></value></member><member><name>dedicatedAccountID</name><value><i4>69</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>0</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>99991231T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>00000101T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>0</string></value></member><member><name>dedicatedAccountID</name><value><i4>80</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>0</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>99991231T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>00000101T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>0</string></value></member><member><name>dedicatedAccountID</name><value><i4>81</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>0</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>99991231T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>00000101T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>0</string></value></member><member><name>dedicatedAccountID</name><value><i4>110</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>0</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>99991231T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>00000101T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>0</string></value></member><member><name>dedicatedAccountID</name><value><i4>116</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>0</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>99991231T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>00000101T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>0</string></value></member><member><name>dedicatedAccountID</name><value><i4>117</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>0</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>99991231T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>00000101T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>0</string></value></member><member><name>dedicatedAccountID</name><value><i4>121</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>0</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>99991231T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>00000101T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>0</string></value></member><member><name>dedicatedAccountID</name><value><i4>127</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>0</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>99991231T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>00000101T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>0</string></value></member><member><name>dedicatedAccountID</name><value><i4>151</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>0</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>99991231T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>00000101T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>0</string></value></member><member><name>dedicatedAccountID</name><value><i4>160</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>0</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>99991231T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>00000101T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>0</string></value></member><member><name>dedicatedAccountID</name><value><i4>166</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>0</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>99991231T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>00000101T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>0</string></value></member><member><name>dedicatedAccountID</name><value><i4>167</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>0</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>99991231T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>00000101T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>0</string></value></member><member><name>dedicatedAccountID</name><value><i4>211</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>0</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>99991231T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>00000101T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>0</string></value></member><member><name>dedicatedAccountID</name><value><i4>222</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>0</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>99991231T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>20150528T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>0</string></value></member><member><name>dedicatedAccountID</name><value><i4>223</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>0</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>99991231T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>20150528T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>0</string></value></member><member><name>dedicatedAccountID</name><value><i4>231</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>0</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>99991231T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>00000101T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>0</string></value></member><member><name>dedicatedAccountID</name><value><i4>241</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>0</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>99991231T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>00000101T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>0</string></value></member><member><name>dedicatedAccountID</name><value><i4>242</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>0</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>99991231T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>00000101T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>0</string></value></member><member><name>dedicatedAccountID</name><value><i4>310</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>0</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>99991231T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>00000101T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>103265</string></value></member><member><name>dedicatedAccountID</name><value><i4>311</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>103265</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>20151204T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>00000101T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>dedicatedAccountActiveValue1</name><value><string>0</string></value></member><member><name>dedicatedAccountID</name><value><i4>7600</i4></value></member><member><name>dedicatedAccountUnitType</name><value><i4>1</i4></value></member><member><name>dedicatedAccountValue1</name><value><string>0</string></value></member><member><name>expiryDate</name><value><dateTime.iso8601>20151204T12:00:00+0000</dateTime.iso8601></value></member><member><name>startDate</name><value><dateTime.iso8601>00000101T12:00:00+0000</dateTime.iso8601></value></member></struct></value></data></array></value></member><member><name>languageIDCurrent</name><value><i4>3</i4></value></member><member><name>negotiatedCapabilities</name><value><array><data><value><i4>0</i4></value></data></array></value></member><member><name>offerInformationList</name><value><array><data><value><struct><member><name>expiryDate</name><value><dateTime.iso8601>20151127T12:00:00+0000</dateTime.iso8601></value></member><member><name>offerID</name><value><i4>3002</i4></value></member><member><name>offerType</name><value><i4>0</i4></value></member><member><name>startDate</name><value><dateTime.iso8601>20151029T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>expiryDate</name><value><dateTime.iso8601>20151205T12:00:00+0000</dateTime.iso8601></value></member><member><name>offerID</name><value><i4>3004</i4></value></member><member><name>offerProviderID</name><value><string>9800295143</string></value></member><member><name>offerType</name><value><i4>3</i4></value></member><member><name>startDate</name><value><dateTime.iso8601>20151105T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>expiryDate</name><value><dateTime.iso8601>20151205T12:00:00+0000</dateTime.iso8601></value></member><member><name>offerID</name><value><i4>3005</i4></value></member><member><name>offerType</name><value><i4>4</i4></value></member><member><name>startDate</name><value><dateTime.iso8601>20151105T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>expiryDateTime</name><value><dateTime.iso8601>20320408T00:00:00+0530</dateTime.iso8601></value></member><member><name>offerID</name><value><i4>3008</i4></value></member><member><name>offerState</name><value><i4>0</i4></value></member><member><name>offerType</name><value><i4>2</i4></value></member><member><name>startDateTime</name><value><dateTime.iso8601>20151105T00:00:00+0530</dateTime.iso8601></value></member></struct></value><value><struct><member><name>expiryDate</name><value><dateTime.iso8601>20151204T12:00:00+0000</dateTime.iso8601></value></member><member><name>offerID</name><value><i4>3009</i4></value></member><member><name>offerType</name><value><i4>0</i4></value></member><member><name>startDate</name><value><dateTime.iso8601>20151105T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>expiryDate</name><value><dateTime.iso8601>20310404T12:00:00+0000</dateTime.iso8601></value></member><member><name>offerID</name><value><i4>7095</i4></value></member><member><name>offerType</name><value><i4>0</i4></value></member><member><name>startDate</name><value><dateTime.iso8601>20141031T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>expiryDate</name><value><dateTime.iso8601>20160130T12:00:00+0000</dateTime.iso8601></value></member><member><name>offerID</name><value><i4>7188</i4></value></member><member><name>offerType</name><value><i4>0</i4></value></member><member><name>startDate</name><value><dateTime.iso8601>20150805T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>expiryDate</name><value><dateTime.iso8601>20151202T12:00:00+0000</dateTime.iso8601></value></member><member><name>offerID</name><value><i4>7302</i4></value></member><member><name>offerType</name><value><i4>0</i4></value></member><member><name>startDate</name><value><dateTime.iso8601>20150831T12:00:00+0000</dateTime.iso8601></value></member></struct></value><value><struct><member><name>expiryDate</name><value><dateTime.iso8601>20151205T12:00:00+0000</dateTime.iso8601></value></member><member><name>offerID</name><value><i4>7600</i4></value></member><member><name>offerType</name><value><i4>0</i4></value></member><member><name>startDate</name><value><dateTime.iso8601>20151105T12:00:00+0000</dateTime.iso8601></value></member></struct></value></data></array></value></member><member><name>originTransactionID</name><value><string>1482767060</string></value></member><member><name>responseCode</name><value><i4>0</i4></value></member><member><name>serviceClassCurrent</name><value><i4>2000</i4></value></member><member><name>serviceFeeExpiryDate</name><value><dateTime.iso8601>20291122T12:00:00+0000</dateTime.iso8601></value></member><member><name>serviceRemovalDate</name><value><dateTime.iso8601>20300220T12:00:00+0000</dateTime.iso8601></value></member><member><name>supervisionExpiryDate</name><value><dateTime.iso8601>20200325T12:00:00+0000</dateTime.iso8601></value></member></struct></value></param></params></methodResponse>");
+      /*  StringBuffer aa = new StringBuffer("<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>\n" +
+                "<methodResponse>\n" +
+                "\t<params>\n" +
+                "\t\t<param>\n" +
+                "\t\t\t<value>\n" +
+                "\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>accountFlags</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t<name>activationStatusFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<boolean>1</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t<name>negativeBarringStatusFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t<name>serviceFeePeriodExpiryFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t<name>serviceFeePeriodWarningActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t<name>supervisionPeriodExpiryFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t<name>supervisionPeriodWarningActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>accountFlagsBefore</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t<name>activationStatusFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<boolean>1</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t<name>negativeBarringStatusFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t<name>serviceFeePeriodExpiryFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t<name>serviceFeePeriodWarningActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t<name>supervisionPeriodExpiryFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t<name>supervisionPeriodWarningActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>accountGroupID</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<i4>0</i4>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>accountHomeRegion</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<i4>0</i4>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>accountValue1</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<string>9000</string>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>activationDate</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<dateTime.iso8601>20130308T12:00:00+0000</dateTime.iso8601>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>availableServerCapabilities</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<array>\n" +
+                "\t\t\t\t\t\t\t\t<data>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<i4>336384</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t</data>\n" +
+                "\t\t\t\t\t\t\t</array>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>creditClearanceDate</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<dateTime.iso8601>20130424T12:00:00+0000</dateTime.iso8601>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>creditClearancePeriod</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<i4>15</i4>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>currency1</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<string>INR</string>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>firstIVRCallFlag</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<boolean>1</boolean>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>languageIDCurrent</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<i4>1</i4>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>masterAccountNumber</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<string>9971224554</string>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>masterSubscriberFlag</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<boolean>1</boolean>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>maxServiceFeePeriod</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<i4>9999</i4>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>maxSupervisionPeriod</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<i4>9999</i4>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>negotiatedCapabilities</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<array>\n" +
+                "\t\t\t\t\t\t\t\t<data>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<i4>0</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t</data>\n" +
+                "\t\t\t\t\t\t\t</array>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>offerInformationList</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<array>\n" +
+                "\t\t\t\t\t\t\t\t<data>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>expiryDate</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<dateTime.iso8601>20130320T12:00:00+0000</dateTime.iso8601>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>offerID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>702</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>offerType</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>0</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>startDate</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<dateTime.iso8601>20130312T12:00:00+0000</dateTime.iso8601>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>expiryDate</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<dateTime.iso8601>20130321T12:00:00+0000</dateTime.iso8601>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>offerID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>713</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>offerType</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>0</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>startDate</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<dateTime.iso8601>20130310T12:00:00+0000</dateTime.iso8601>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>expiryDate</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<dateTime.iso8601>20130325T12:00:00+0000</dateTime.iso8601>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>offerID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>714</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>offerType</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>0</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>startDate</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<dateTime.iso8601>20130310T12:00:00+0000</dateTime.iso8601>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>expiryDate</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<dateTime.iso8601>20130326T12:00:00+0000</dateTime.iso8601>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>offerID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>716</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>offerType</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>0</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>startDate</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<dateTime.iso8601>20130310T12:00:00+0000</dateTime.iso8601>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>expiryDateTime</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<dateTime.iso8601>20130316T13:45:24+0530</dateTime.iso8601>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>offerID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>721</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>offerState</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>1</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>offerType</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>2</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>startDateTime</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<dateTime.iso8601>20130311T13:45:24+0530</dateTime.iso8601>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t</data>\n" +
+                "\t\t\t\t\t\t\t</array>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>originTransactionID</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<string>00000001</string>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>pamInformationList</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<array>\n" +
+                "\t\t\t\t\t\t\t\t<data>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>currentPamPeriod</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<string>8</string>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>lastEvaluationDate</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<dateTime.iso8601>20130310T12:00:00+0000</dateTime.iso8601>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>pamClassID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>75</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>pamServiceID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>66</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>pamServicePriority</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>0</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>scheduleID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>66</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t</data>\n" +
+                "\t\t\t\t\t\t\t</array>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>pinCode</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<string>********</string>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>responseCode</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<i4>0</i4>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>serviceClassCurrent</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<i4>5235</i4>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>serviceFeeExpiryDate</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<dateTime.iso8601>20130409T12:00:00+0000</dateTime.iso8601>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>serviceFeePeriod</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<i4>30</i4>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>serviceOfferings</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<array>\n" +
+                "\t\t\t\t\t\t\t\t<data>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>1</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>2</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>3</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>4</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>5</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>6</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>7</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>8</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>9</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>10</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>11</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>12</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>13</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>14</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>15</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>16</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>17</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>18</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>19</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>20</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>21</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>22</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>23</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>24</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>25</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>26</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>27</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>28</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>29</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>30</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingActiveFlag</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<boolean>0</boolean>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<name>serviceOfferingID</name>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t\t<i4>31</i4>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t</data>\n" +
+                "\t\t\t\t\t\t\t</array>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>serviceRemovalDate</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<dateTime.iso8601>20130708T12:00:00+0000</dateTime.iso8601>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>serviceRemovalPeriod</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<i4>90</i4>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>supervisionExpiryDate</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<dateTime.iso8601>20130409T12:00:00+0000</dateTime.iso8601>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>supervisionPeriod</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<i4>30</i4>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t<name>ussdEndOfCallNotificationID</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<i4>51</i4>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t<member>accountafterrefill\n" +
+                "\t\t\t\t\t\t<name>accountAfterRefill</name>\n" +
+                "\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t<struct>\n" +
+                "\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t<name>accountValue1</name>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<string>9000</string>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t\t<member>\n" +
+                "\t\t\t\t\t\t\t\t\t<name>supervisionExpiryDate</name>\n" +
+                "\t\t\t\t\t\t\t\t\t<value>\n" +
+                "\t\t\t\t\t\t\t\t\t\t<dateTime.iso8601>20130409T12:00:00+0000</dateTime.iso8601>\n" +
+                "\t\t\t\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t\t\t\t</member>\n" +
+                "\t\t\t\t\t\t\t</struct>\n" +
+                "\t\t\t\t\t\t</value>\n" +
+                "\t\t\t\t\t</member>\n" +
+                "\t\t\t\t</struct>\n" +
+                "\t\t\t</value>\n" +
+                "\t\t</param>\n" +
+                "\t</params>\n" +
+                "</methodResponse>");*/
+        //aa.toString().trim();
+       //String temp = StringUtils.remove(aa.toString(),"\t");
+
+        //System.out.println(StringUtils.remove(temp,"\n").trim().indexOf(searchString));
+        //String temp1 =  StringUtils.remove(temp,"\n").trim();
+        //int index = temp1.indexOf(searchString);
+        //aa.substring(index);
+        //System.out.println("index value="+index);
+
+      //  temp1.replac
+        //System.out.println(new StringBuffer(temp1).replace(index+(searchString.length()),index+(searchString.length()+1),"124"));
+        //aa.delete(index+searchString.length(),index+searchString.length());
+        //System.out.println(aa.replace(index+(searchString.length()),index+(searchString.length()+1),"124"));
+        //new Test().printResponse("C:/data/workspace/cis/dst/cn/mock/mock-server/ResponseFiles/prepaid/sme/voucher/VoucherCodeActivation.xml",searchString);
+    }
+
+    public void printResponse(String path, String  searchString){
+        try (BufferedReader reader = new BufferedReader(new FileReader(path))) {
+            String line = null;
+            StringBuilder stringBuilder = new StringBuilder();
+            String ls = System.getProperty("line.separator");
+
+            while ((line = reader.readLine()) != null) {
+                stringBuilder.append(line);
+                stringBuilder.append(ls);
+            }
+                /* String temp = StringUtils.remove(stringBuilder.toString(),"\t");
+                String temp1 =  StringUtils.remove(stringBuilder.toString(),"\n").trim();
+                int index = temp1.indexOf(searchString);
+                stringBuilder = new StringBuilder(temp1).replace(index+(searchString.length()),index+(searchString.length()+1),"124");*/
+            //System.out.println(WordUtils.wrap(stringBuilder.toString(),searchString.length()));
+            String wrap = WordUtils.wrap(stringBuilder.toString(),searchString.length());
+            List<String> w= wrapText(stringBuilder.toString());
+
+				int index = w.stream().findAny().get().indexOf(searchString);
+
+				stringBuilder.replace(index+(searchString.length()),index+(searchString.length()+1),"124");
+
+            System.out.println("Response Path::\n"+stringBuilder.toString());
+            System.out.println("index="+index);
+
+        } catch (Exception e) {
+            e.printStackTrace();
+
+        }
+    }
+    private static List<String> wrapText(String description) {
+        description = description.trim();
+        return Arrays.asList(description.split("\n"));
+    }
+    public static List<String> wrapString(String text, int maxLength) {
+        List<String> tmpStrings = new ArrayList<String>();
+        if (text == null) {
+            return tmpStrings;
+        }/*from   w  w  w .j a va  2s  . c om*/
+        text = text.trim();
+        if (text.length() <= maxLength) {
+            tmpStrings.add(text);
+            return tmpStrings;
+        }
+        while (text.length() > maxLength) {
+            int i = maxLength;
+            while (true) {
+                if (text.charAt(i) == ' ') {
+                    break;
+                } else if (i == 0) {
+                    i = maxLength;
+                    break;
+                }
+                i--;
+            }
+            tmpStrings.add(text.substring(0, i));
+            text = text.substring(i + 1).trim();
+        }
+        if (text.length() > 0) {
+            tmpStrings.add(text);
+        }
+        return tmpStrings;
+    }
+}
