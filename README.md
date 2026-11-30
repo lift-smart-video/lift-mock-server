@@ -4,14 +4,14 @@ LIFT Smart Video Platform mock server for 3PP Integrations
 
 ## Getting Started
 
-This project is based on Spring Boot (2.6.6) framework. It exposes services via REST APIs exposed via Apache Camel Routes.
+This project is based on Spring Boot (4.1.3 , was 2.6.6) framework. It exposes services via REST APIs exposed via Apache Camel Routes.
 
 ## Requirements 
 
 For building and running the application you need:
 
-- [JDK11](https://docs.aws.amazon.com/corretto/latest/corretto-11-ug/downloads-list.html)
-- [Maven 3](https://maven.apache.org/)
+- [JDK25](https://docs.aws.amazon.com/corretto/latest/corretto-25-ug/downloads-list.html)
+- [Maven 4](https://maven.apache.org/)
 
 ## Running the application locally
 
