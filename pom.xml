@@ -11,7 +11,7 @@
   <relativePath/> <!-- lookup parent from repository -->
  </parent>
 
- <groupId>org.none.lift.mock</groupId>
+ <groupId>lift-smart-video</groupId>
  <artifactId>mock-server</artifactId>
  <version>0.0.1-SNAPSHOT</version>
  <name>mock-server</name>
